@@ -3,7 +3,7 @@ Upgrades can be used on most of the machines in PA. The upgrades do different th
 ## Recipes
 
 ### Wooden Upgrade
-<img alt="Wooden Upgrade" src="https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/WoodenUpgrade.png" height="115" width="256" />
+![Wooden Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/WoodenUpgrade.png)
 
 ### Stone Upgrade
 <img alt="Stone Upgrade" src="https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/StoneUpgrade.png" height="115" width="245" />
