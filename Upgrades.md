@@ -3,13 +3,13 @@ Upgrades can be used on most of the machines in PA. The upgrades do different th
 ## Recipes
 
 ### Wooden Upgrade
-![Wooden Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/WoodenUpgrade.png)
+![Wooden Upgrade](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/WoodenUpgrade.png)
 
 ### Stone Upgrade
-![Stone Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/StoneUpgrade.png)
+![Stone Upgrade](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/StoneUpgrade.png)
 
 ### Iron Upgrade
-![Iron Upgrades](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/IronUpgrade.png)
+![Iron Upgrades](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/IronUpgrade.png)
 
 ### Diamond Upgrade
-![Diamond Upgrades](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/DiamondUpgrade.png)
+![Diamond Upgrades](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/DiamondUpgrade.png)
