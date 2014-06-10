@@ -5,7 +5,7 @@ _Mod requires Forge to be installed._
 
 The mod has the following blocks and items:
 
-## Upgrades
+## [Upgrades](Upgrades)
 There are 4 tiers of upgrades that will upgrade most of the machine in PA, normally range but they may do something else. Check out the block pages to find out what they do for that block.
 
 ## The Miner
