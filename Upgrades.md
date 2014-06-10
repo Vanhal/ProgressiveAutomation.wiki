@@ -6,10 +6,10 @@ Upgrades can be used on most of the machines in PA. The upgrades do different th
 ![Wooden Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/WoodenUpgrade.png)
 
 ### Stone Upgrade
-<img alt="Stone Upgrade" src="https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/StoneUpgrade.png" height="115" width="245" />
+![Stone Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/StoneUpgrade.png)
 
 ### Iron Upgrade
-<img alt="Iron Upgrade" src="https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/IronUpgrade.png" height="115" width="245" />
+![Iron Upgrades](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/IronUpgrade.png)
 
 ### Diamond Upgrade
-<img alt="Diamond Upgrade" src="https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/DiamondUpgrade.png" height="115" width="245" />
+![Diamond Upgrades](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/DiamondUpgrade.png)
