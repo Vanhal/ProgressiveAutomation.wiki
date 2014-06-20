@@ -3,22 +3,22 @@ PA bas a very basic generator that will produce RF by burning any furnace fuels.
 ## Default Generator Values
 
 **Wooden Generator**
-Stores: 20,000 RF
-Produces: 20 RF/t
-_FIRE RISK!_ This generator may set flammable objects next to it on fire AND can burn.
+* Stores: 20,000 RF
+* Produces: 20 RF/t
+* _FIRE RISK!_ This generator may set flammable objects next to it on fire AND can burn.
 
 **Stone Generator**
-Stores: 40,000 RF
-Produces: 40 RF/t
-_FIRE RISK!_ This generator may set flammable objects next to it on fire.
+* Stores: 40,000 RF
+* Produces: 40 RF/t
+* _FIRE RISK!_ This generator may set flammable objects next to it on fire.
 
 **Iron Generator**
-Stores: 80,000 RF
-Produces: 80 RF/t
+* Stores: 80,000 RF
+* Produces: 80 RF/t
 
 **Diamond Generator**
-Stores: 160,000 RF
-Produces: 160 RF/t
+* Stores: 160,000 RF
+* Produces: 160 RF/t
 
 ## Recipes
 ### Wooden Generator
