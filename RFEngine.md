@@ -6,4 +6,4 @@ By default (can be changed in the configs) the engines can store 40,000 RF.
 
 ## Recipe
 
-![RF Engine](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/RFEngine.png)
+![RF Engine](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/items/RFEngine.png)
