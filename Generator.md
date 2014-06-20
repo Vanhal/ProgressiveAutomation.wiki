@@ -1,6 +1,7 @@
 PA bas a very basic generator that will produce RF by burning any furnace fuels. The generator can be connected with any RF support mod pipes, conduits and cables as well as powering any adjacent machines. It comes in 4 tiers and all tiers produce the same total amount of power from the same item burnt, they just do so at different speeds.
 
 ## Default Generator Values
+Stored power WILL be lost when upgrading.
 
 **Wooden Generator**
 * Stores: 20,000 RF
