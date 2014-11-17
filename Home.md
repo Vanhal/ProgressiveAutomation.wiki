@@ -22,6 +22,10 @@ You can read more about how the miner works on the [Miners](Miner) page.
 A simple machine for creating a tree farm. Requires an axe and fuel to run.
 Read more about it on the [Chopper](Chopper) page.
 
+## [The Planter](Planter)
+A simple machine for farming various crops and other plants. Requires an hoe and fuel to run.
+Read more about it on the [Planter](Planter) page.
+
 ## [The Generator](Generator)
 This is a simple Generator that just requires fuel to run. All tiers produce the same amount, the later tiers just produce it faster.
 You can read more about how the generator works on the [Generator](Generator) page.
