@@ -32,4 +32,4 @@ You can read more about how the generator works on the [Generator](Generator) pa
 
 ## [The Crafter](Crafter)
 This machine will, for the cost of a small amount of fuel, craft an item that is selected in the left hand crafting grid using the items that are in the right hand storage slots.
-You can read more about how the generator works on the [Crafter](Crafter) page
+You can read more about how the Crafter works on the [Crafter](Crafter) page
