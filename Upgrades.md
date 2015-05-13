@@ -1,3 +1,4 @@
+
 Upgrades can be used on most of the machines in PA. The upgrades do different things depending on the machine they are used it. You can only use the same tier upgrade as the machine you are trying to use it in. You can get the upgrades back from a machine by breaking it.
 
 ## Recipes
