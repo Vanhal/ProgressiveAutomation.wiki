@@ -5,14 +5,18 @@ _Mod requires Forge to be installed._
 
 The mod has the following blocks and items:
 
+# Items
+
 ## [Upgrades](Upgrades)
-There are 4 tiers of upgrades that will upgrade most of the machine in PA, normally range but they may do something else. Check out the block pages to find out what they do for that block.
+Most of the machine in Progressive Automation are able to take some sort of upgrade. These upgrades can do things like increase the range of the machine to adding new functionality to the machine.
 
 ## [RFEngine](RFEngine)
 You can put this little item into the fuel slot of any PA machine and it will enable the machine to accept and run off RF power instead of solid fuel.
 
 ## [Wither Tools](WitherTools)
 By infusing the energies of a nether star into basic resources it is possible to create a version of them that seems to be able to withstand a lot more durability. Using these resources you should be able to create tools that can be used for a much longer time, but otherwise have the same properties.
+
+#Blocks / Machines
 
 ## [The Miner](Miner)
 This is a simple mining block that requires fuel and tools to run.
