@@ -9,7 +9,15 @@ The axe can only be up to the same level as the chopper, so you can only put a w
 
 The speed at which the chopper will break leaves will be faster when using a higher level chopper and does not depend on the level of the axe used.
 
-## Upgrade Usage
+## Placement
+![Chopper Placement](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/chopperRange.PNG)
+
+The Chopper should be placed on the same level as to where you want to plant your saplings. In the above picture the first sapling would be placed on the green wool (if the wool was dirt/grass). Without any range upgrades that is the only sapling that would be placed. If you added 1 range upgrade then a sapling would be placed on the blue wool. Another upgrade would unlock the red wool and each upgrade would spiral around the machine.
+
+It should be noted that the first sapling will always be to the east unless the machine is rotated with a wrench.
+
+
+## Upgrade
 By default the chopper will only plant and harvest directly in front of it on the same level but the range can be upgraded by a single block with each additional upgrade that is put into it. You can put as many upgrades as you wish into the chopper but the upgrades need to be of the same type of the chopper.
 
 ## Recipes
