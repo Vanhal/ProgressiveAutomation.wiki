@@ -1,3 +1,5 @@
+![Miner](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/minerHeader.png)
+
 To start out using PA for mining you will need to make a wooden miner.
 
 When placed this you can click on the miner to open the mining interface. To start the miner you will need to put the following items into it:
