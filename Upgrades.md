@@ -20,3 +20,7 @@ Range upgrades increase the range of the machines. You will need to use the same
 **Diamond Upgrade**
 
 ![Diamond Upgrades](http://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/DiamondUpgrade.png)
+
+### Wither Upgrade
+The wither upgrade will (by default) make the standard range upgrades be worth 4 times as much.
+![Wither Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/upgrades/wither.png)
