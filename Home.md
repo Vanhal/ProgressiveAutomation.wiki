@@ -1,4 +1,4 @@
-Welcome to the ModJam wiki!
+Welcome to the Progressive Automation wiki!
 This mod provides low tech automation tools for common tasks.
 
 _Mod requires Forge to be installed._
