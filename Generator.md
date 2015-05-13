@@ -1,4 +1,4 @@
-(https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/header.png)
+![Generators](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/header.png)
 
 PA has a very basic generator that will produce RF by burning any furnace fuels. The generator can be connected to any RF supported mod pipes, conduits and cables as well as powering any adjacent machines. It comes in 4 tiers and all tiers produce the same total amount of power from the same item burnt, they just do so at different speeds.
 
@@ -28,10 +28,10 @@ Stored power WILL be lost when upgrading.
 ![Wooden Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/WoodenGenerator.png)
 
 ### Stone Generator
-![Wooden Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/StoneGenerator.png)
+![Stone Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/StoneGenerator.png)
 
 ### Iron Generator
-![Wooden Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/IronGenerator.png)
+![Iron Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/IronGenerator.png)
 
 ### Diamond Generator
-![Wooden Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/DiamondGenerator.png)
+![Diamond Generator](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/generator/DiamondGenerator.png)
