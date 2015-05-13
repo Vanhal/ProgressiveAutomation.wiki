@@ -8,8 +8,10 @@ When placed this you can click on the miner to open the mining interface. To sta
 
 The tools can only be up to the same level as the miner, so you can only put wooden tools in a wooden miner, and you can put wooden, stone and iron tools in a iron miner. Once running the miner will attempt to keep the cobblestone and fuel filled with the items that it mines. If the internal inventory is full the miner will eject items into the world. It will also automatically put items into any inventory (like a chest) on top of the miner.
 
-## Upgrade Usage
-By default the miner will only mine directly underneath it but the range can be upgraded by a single block with each additional upgrade that is put into it. You can put as many upgrades as you wish into the miner but the upgrades need to be of the same type of the miner. To get the upgrades back just break the miner.
+## Upgrades
+By default the miner will only mine directly underneath it but the range can be upgraded by a single block with each additional range upgrade that is put into it. You can put as many upgrades as you wish into the miner but the upgrades need to be of the same type of the miner. To get the upgrades back just break the miner.
+
+The Miner will also accept the Wither Upgrade, Cobble Gen Upgrade and the Filler Upgrade.
 
 ## Recipes
 ### Wooden Miner
