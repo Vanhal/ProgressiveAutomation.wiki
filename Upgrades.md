@@ -54,3 +54,21 @@ These upgrades can be used in the Killer Machine to determine what entities the 
 Will make the machine only attack animals.
 
 ![Animal Filter Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/upgrades/animalFilter.png)
+
+**Mob Filter Upgrade**
+
+Will make the machine only attack enemy mobs.
+
+![Mob Filter Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/upgrades/mobFilter.png)
+
+**Player Filter Upgrade**
+
+Will make the machine only players, all players, including you!
+
+![Mob Filter Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/upgrades/playerFilter.png)
+
+**Adult Filter Upgrade**
+
+This is a special upgrade. On its own it will make the machine only attack adult mobs, so baby animals or zombies will not be attacked. You can combine this upgrade with the animal upgrade so that it will only attack adult animals, perfect for an animal farm!
+
+![Mob Filter Upgrade](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/upgrades/adultFilter.png)
