@@ -28,7 +28,7 @@ By default the planter will only plant and harvest directly in front of it on th
 ### Stone Planter
 ![Stone Planter](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/Planter/StonePlanter.png)
 
-### Iron Chopper
+### Iron Planter
 ![Iron Planter](https://dl.dropboxusercontent.com/u/3886989/World%20Snapshots/PA/Planter/IronPlanter.png)
 
 ### Diamond Planter
